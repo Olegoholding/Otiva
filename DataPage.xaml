@@ -14,11 +14,11 @@
             <RowDefinition Height="60"/>
         </Grid.RowDefinitions>
 
-        <DataGrid/>
+        <DataGrid Name="dataGrid"/>
 
         <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="10">
-            <Button Content="Добавить" Width="200" Style="{StaticResource button}" FontSize="16" FontWeight="Bold" />
-            <Button Content="Удалить" Width="200" Style="{StaticResource button}" FontSize="16" FontWeight="Bold" Margin="15,0,0,0" />
+            <Button Name="addBtn" Click="addBtn_Click" Content="Добавить" Width="200" Style="{StaticResource button}" FontSize="16" FontWeight="Bold" />
+            <Button Name="dltBtn" Click="dltBtn_Click" Content="Удалить" Width="200" Style="{StaticResource button}" FontSize="16" FontWeight="Bold" Margin="15,0,0,0" />
         </StackPanel>
     </Grid>
 </Page>

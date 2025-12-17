@@ -24,7 +24,7 @@ namespace Otiva
 
         private void Button_Click(object sender, RoutedEventArgs e)
         {
-            frame.Content = new DataPage();
+            frame.Content = new DataPage($"SELECT * FROM {((Button)sender).Uid.ToString().ToLower()}", ((Button)sender).Uid.ToString().ToLower());
         }
     }
 }

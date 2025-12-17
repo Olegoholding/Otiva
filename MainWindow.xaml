@@ -20,7 +20,7 @@
 
             <ScrollViewer Margin="0,40,0,0">
                 <WrapPanel Width="820" Margin="15,0,15,15">
-                    <Button Style="{StaticResource button}" Margin="15" Click="Button_Click">
+                    <Button Uid="Объекты" Style="{StaticResource button}" Margin="15" Click="Button_Click">
                         <Grid Width="200" Height="200" Margin="20">
                             <Grid.RowDefinitions>
                                 <RowDefinition Height="auto"/>
@@ -36,7 +36,7 @@
                         </Grid>
                     </Button>
 
-                    <Button Style="{StaticResource button}" Margin="15" Click="Button_Click">
+                    <Button Uid="Клиенты" Style="{StaticResource button}" Margin="15" Click="Button_Click">
                         <Grid Width="200" Height="200" Margin="20">
                             <Grid.RowDefinitions>
                                 <RowDefinition Height="auto"/>
@@ -52,7 +52,7 @@
                         </Grid>
                     </Button>
 
-                    <Button Style="{StaticResource button}" Margin="15" Click="Button_Click">
+                    <Button Uid="Агенты" Style="{StaticResource button}" Margin="15" Click="Button_Click">
                         <Grid Width="200" Height="200" Margin="20">
                             <Grid.RowDefinitions>
                                 <RowDefinition Height="auto"/>
@@ -68,7 +68,7 @@
                         </Grid>
                     </Button>
 
-                    <Button Style="{StaticResource button}" Margin="15" Click="Button_Click">
+                    <Button Uid="Сделки" Style="{StaticResource button}" Margin="15" Click="Button_Click">
                         <Grid Width="200" Height="200" Margin="20">
                             <Grid.RowDefinitions>
                                 <RowDefinition Height="auto"/>
