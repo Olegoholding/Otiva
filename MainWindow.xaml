@@ -1,0 +1,94 @@
+﻿<Window x:Class="Otiva.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Otiva"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="550" Width="850">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto"/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+        <Border Background="Red">
+            <TextBlock Cursor="Hand" Text="Этажи" VerticalAlignment="Center" HorizontalAlignment="Center" FontSize="30" Margin="15,15,0,15" FontWeight="Bold" Foreground="White" FontFamily="Century Gothic" MouseLeftButtonDown="TextBlock_MouseLeftButtonDown"/>
+        </Border>
+
+        <Grid Grid.Row="1" >
+            <TextBlock Text="Рекомендуемое:" Margin="15,15,0,0" FontSize="20" FontWeight="Bold"/>
+
+            <ScrollViewer Margin="0,40,0,0">
+                <WrapPanel Width="820" Margin="15,0,15,15">
+                    <Button Style="{StaticResource button}" Margin="15" Click="Button_Click">
+                        <Grid Width="200" Height="200" Margin="20">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="auto"/>
+                                <RowDefinition/>
+                            </Grid.RowDefinitions>
+                            <TextBlock FontWeight="Bold" FontSize="22"><Run Language="ru-ru" Text="Объекты"/></TextBlock>
+
+                            <Viewbox Grid.Row="1" HorizontalAlignment="Right" VerticalAlignment="Bottom" Width="140" >
+                                <Canvas Width="50" Height="50">
+                                    <Path Fill="red" Data="M11 2a.5.5 0 0 1 .5.5V4l1 .001a1.5 1.5 0 0 1 1.5 1.5v2.553a2.5 2.5 0 0 0-2 2.45V18h-2V8.004a2 2 0 0 0-2-2v-.503a1.5 1.5 0 0 1 1.5-1.5h1V2.5A.5.5 0 0 1 11 2M8.644 7.239c-.28-.197-.48-.204-.648-.153a1 1 0 0 0-.135.064L4.728 9.03A1.5 1.5 0 0 0 4 10.316V16.5A1.5 1.5 0 0 0 5.5 18H9V8.004a1 1 0 0 0-.356-.765M15.5 9v.004h-1a1.5 1.5 0 0 0-1.5 1.5V18h3.5a1.5 1.5 0 0 0 1.5-1.5v-6A1.5 1.5 0 0 0 16.5 9z" Height="50" Stretch="Fill" Width="50" HorizontalAlignment="Left" VerticalAlignment="Center" />
+                                </Canvas>
+                            </Viewbox>
+                        </Grid>
+                    </Button>
+
+                    <Button Style="{StaticResource button}" Margin="15" Click="Button_Click">
+                        <Grid Width="200" Height="200" Margin="20">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="auto"/>
+                                <RowDefinition/>
+                            </Grid.RowDefinitions>
+                            <TextBlock FontWeight="Bold" FontSize="22"><Run Language="ru-ru" Text="Клиенты"/></TextBlock>
+
+                            <Viewbox Grid.Row="1" HorizontalAlignment="Right" VerticalAlignment="Bottom" Width="140" >
+                                <Canvas Width="50" Height="50">
+                                    <Path Fill="red" Data="M8.5 4.5a2.5 2.5 0 1 1-5 0a2.5 2.5 0 0 1 5 0m2.4 7.506c.11.542-.348.994-.9.994H2c-.553 0-1.01-.452-.902-.994a5.002 5.002 0 0 1 9.803 0M14.002 12h-1.59a2.556 2.556 0 0 0-.04-.29a6.476 6.476 0 0 0-1.167-2.603a3.002 3.002 0 0 1 3.633 1.911c.18.522-.283.982-.836.982M12 8a2 2 0 1 0 0-4a2 2 0 0 0 0 4" Height="50" Stretch="Fill" Width="60" HorizontalAlignment="Left" VerticalAlignment="Center" Canvas.Left="-10.179" />
+                                </Canvas>
+                            </Viewbox>
+                        </Grid>
+                    </Button>
+
+                    <Button Style="{StaticResource button}" Margin="15" Click="Button_Click">
+                        <Grid Width="200" Height="200" Margin="20">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="auto"/>
+                                <RowDefinition/>
+                            </Grid.RowDefinitions>
+                            <TextBlock FontWeight="Bold" FontSize="22"><Run Language="ru-ru" Text="Агенты"/></TextBlock>
+
+                            <Viewbox Grid.Row="1" HorizontalAlignment="Right" VerticalAlignment="Bottom" Width="140" >
+                                <Canvas Width="50" Height="50">
+                                    <Path Fill="red" Data="M28.523 23.813c-.518-.51-6.795-2.938-7.934-3.396c-1.133-.45-1.585-1.697-1.585-1.697s-.51.282-.51-.51c0-.793.51.51 1.02-2.548c0 0 1.415-.397 1.134-3.68h-.34s.85-3.51 0-4.698c-.853-1.188-1.187-1.98-3.06-2.548c-1.87-.567-1.19-.454-2.548-.396c-1.36.057-2.492.793-2.492 1.188c0 0-.85.057-1.188.397c-.34.34-.906 1.924-.906 2.32s.283 3.06.566 3.624l-.337.11c-.283 3.284 1.132 3.682 1.132 3.682c.51 3.058 1.02 1.755 1.02 2.548c0 .792-.51.51-.51.51s-.453 1.246-1.585 1.697c-1.132.453-7.416 2.887-7.927 3.396c-.51.52-.453 2.896-.453 2.896h26.954s.063-2.378-.453-2.897zm-6.335 2.25h-4.562v-1.25h4.562z" Height="50" Stretch="Fill" Width="59" HorizontalAlignment="Left" VerticalAlignment="Center" Canvas.Left="-8.571" />
+                                </Canvas>
+                            </Viewbox>
+                        </Grid>
+                    </Button>
+
+                    <Button Style="{StaticResource button}" Margin="15" Click="Button_Click">
+                        <Grid Width="200" Height="200" Margin="20">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="auto"/>
+                                <RowDefinition/>
+                            </Grid.RowDefinitions>
+                            <TextBlock FontWeight="Bold" FontSize="22" TextWrapping="Wrap"><Run Language="ru-ru" Text="Сделки"/></TextBlock>
+
+                            <Viewbox Grid.Row="1" HorizontalAlignment="Right" VerticalAlignment="Bottom" Width="140" >
+                                <Canvas Width="50" Height="50">
+                                    <Path Fill="red" Data="M14.25 2.5a.25.25 0 0 0-.25-.25H7A2.75 2.75 0 0 0 4.25 5v14A2.75 2.75 0 0 0 7 21.75h10A2.75 2.75 0 0 0 19.75 19V9.147a.25.25 0 0 0-.25-.25H15a.75.75 0 0 1-.75-.75zm.75 9.75a.75.75 0 0 1 0 1.5H9a.75.75 0 0 1 0-1.5zm0 4a.75.75 0 0 1 0 1.5H9a.75.75 0 0 1 0-1.5z" Height="50" Stretch="Fill" Width="46" HorizontalAlignment="Left" VerticalAlignment="Center" Canvas.Left="4.047" Canvas.Top="-0.179" />
+                                    <Path Fill="red" Data="M15.75 2.824c0-.184.193-.301.336-.186c.121.098.23.212.323.342l3.013 4.197c.068.096-.006.22-.124.22H16a.25.25 0 0 1-.25-.25z" Height="14" Stretch="Fill" Width="13" HorizontalAlignment="Left" VerticalAlignment="Center" Canvas.Left="36.951" Canvas.Top="-0.132" />
+                                </Canvas>
+                            </Viewbox>
+                        </Grid>
+                    </Button>
+
+                </WrapPanel>
+            </ScrollViewer>
+
+        </Grid>
+        <Frame Grid.Row="1" Name="frame" NavigationUIVisibility="Hidden"/>
+    </Grid>
+</Window>
